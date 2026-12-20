@@ -1,4 +1,4 @@
-### Hi, I'm Naman
+### Hi, I'm Naman 👋
 
 Engineer, founder, and obsessive builder. I like building the future at the intersection of software, AI, and hardware.
 
