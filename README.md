@@ -11,6 +11,6 @@ Outside work: Building Drones and Financial Portfolios
 
 Tech
 
-Python · C++ · C · PyTorch · CUDA · OpenCV · Linux · AWS
+Python · C++ · C · PyTorch · CUDA · OpenCV · Linux · AWS · Rust
 
 [Website](https://naman.nagelia.com) · [LinkedIn](https://www.linkedin.com/in/naman-nagelia/) · nagelia.naman@gmail.com
